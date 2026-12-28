@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: rgb(106, 0, 255);
+}
+
+h2 {
+    color: #333;
+}
+nav {
+    background-color: blue;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+.container {
+    font-size: 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+ul li {
+    margin: 8px 0;
+}
+img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+
+.container {
+    text-align: center;
+}
+
+ul {
+    list-style-position: inside;
+}
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+.project {
+    background-color: #f0f0f0;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.project h3 {
+    margin-top: 0;
+}
+nav a:hover {
+    color: yellow;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.project:hover {
+    transform: scale(1.02);
+}
+.contact-box{
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.contact-box input,
+.contact-box textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
